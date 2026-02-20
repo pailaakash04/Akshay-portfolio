@@ -1,0 +1,11 @@
+{
+  "files": {
+    "main.css": "/Akshay-portfolio/static/css/main.a119faeb.css",
+    "main.js": "/Akshay-portfolio/static/js/main.d055ae79.js",
+    "index.html": "/Akshay-portfolio/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.a119faeb.css",
+    "static/js/main.d055ae79.js"
+  ]
+}
